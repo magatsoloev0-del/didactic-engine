@@ -1,0 +1,2 @@
+TG_BOT_API_KEY=your_telegram_token
+OPENAI_API_KEY=your_openai_token   # оставьте пустым, если не нужен автоанализ
